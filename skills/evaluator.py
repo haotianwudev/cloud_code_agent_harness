@@ -24,7 +24,7 @@ _SYSTEM = (
 
 @registry.register
 class EvaluatorSkill(OllamaSkill):
-    model = "qwen2.5:9b"
+    model = "qwen3.5:latest"
 
     meta = SkillMeta(
         skill_id="evaluator",
