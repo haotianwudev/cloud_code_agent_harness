@@ -1,0 +1,27 @@
+{
+  "workflow_id": "test_workflow",
+  "name": "Random Result -> Evaluator",
+  "description": "Flips a coin (50/50 random), then evaluates the outcome as pass or fail.",
+  "nodes": [
+    {
+      "id": "node_random",
+      "skill_id": "random_result",
+      "display_name": "Coin Flip",
+      "parameters": {}
+    },
+    {
+      "id": "node_eval",
+      "skill_id": "evaluator",
+      "display_name": "Evaluate Result",
+      "parameters": {
+        "value": "{{node_random.result}}"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_node": "node_random",
+      "to_node": "node_eval"
+    }
+  ]
+}
